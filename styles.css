@@ -46,3 +46,14 @@ footer{
 img{
     max-width: 100%;
 }
+nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+nav li {
+    margin-bottom: 5px;
+}
+nav li p {
+    margin: 5px 0;
+}
